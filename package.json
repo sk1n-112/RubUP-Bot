@@ -1,0 +1,15 @@
+{
+  "name": "rubup-telegram-bot",
+  "version": "1.0.0",
+  "description": "RubUP Telegram Bot and Mini App with NFT upgrades, cases, games, and admin deposit/withdraw requests",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
